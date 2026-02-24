@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Electric Trucks | EVOLVE Electric</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="../../assets/styles/style.css">
+    <link rel="stylesheet" href="../../assets/styles/vehicles.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav border-bottom">
+        <div class="container-fluid mx-5">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../../assets/images/logo.png" alt="EVOLVE Electric" width="100" height="54" class="logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav mx-auto gap-4">
+                    <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="../vehicles.html" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Vehicles
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="../vehicles.html">ALL</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="./e-scooters.html">E-Scooter</a></li>
+                            <li><a class="dropdown-item" href="./e-bikes.html">E-Bikes</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="./e-cars.html">E-Cars</a></li>
+                            <li><a class="dropdown-item" href="./e-buses.html">E-Buses</a></li>
+                            <li><a class="dropdown-item" href="./e-trucks.html">E-Trucks</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../technology.html">Technology</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="../charging.html">Charging</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="../contact.html">Contact Us</a></li>
+                </ul>
+
+                <a href="test-drive.html" class="btn btn-primary rounded-pill px-4">
+                    Book Test Drive
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="nav-space"></div>
+
+    <!-- HERO -->
+    <section class="vehicles-hero py-5">
+        <div class="container text-center vehicle-hero-content">
+
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb" data-bs-theme="dark" class="mb-4">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../vehicles.html">Vehicles</a></li>
+                    <li class="breadcrumb-item active">Electric Trucks</li>
+                </ol>
+            </nav>
+
+            <div class="hero">
+                <h1 class="fw-bold">Electric Trucks</h1>
+                <p class="mx-auto" style="max-width:500px;">
+                    Heavy-duty and Pickup electric trucks engineered for logistics and commercial transport.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="container d-lg-none my-3">
+        <button class="btn btn-outline-light w-100" data-bs-toggle="offcanvas" data-bs-target="#vehicleFilter">
+            Filter
+        </button>
+    </div>
+
+    <!-- CONTENT -->
+    <section class="container-fluid vehicle-section vehicle-scooters py-5">
+
+        <div class="row">
+            <aside class="col-lg-3 d-none d-lg-block vehicle-filter">
+                <div class="filter-box p-4 sticky-top">
+
+                    <h5 class="mb-4">Filter</h5>
+
+                    <!-- Usage Type -->
+                    <div class="mb-4">
+                        <h6>Usage</h6>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="usage-personal">
+                            <label class="form-check-label" for="usage-personal">
+                                Personal
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="usage-commercial">
+                            <label class="form-check-label" for="usage-commercial">
+                                Commercial
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Range -->
+                    <div class="mb-4">
+                        <h6>Range</h6>
+                        <select class="form-select">
+                            <option selected>Any</option>
+                            <option>Up to 100 km</option>
+                            <option>100 – 300 km</option>
+                            <option>300 – 500 km</option>
+                            <option>500+ km</option>
+                        </select>
+                    </div>
+
+                    <!-- Charging -->
+                    <div class="mb-4">
+                        <h6>Charging</h6>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="charge-home">
+                            <label class="form-check-label" for="charge-home">
+                                Home Charging
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="charge-fast">
+                            <label class="form-check-label" for="charge-fast">
+                                Fast Charging
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Budget -->
+                    <div class="mb-4">
+                        <h6>Budget</h6>
+                        <select class="form-select">
+                            <option selected>Any</option>
+                            <option>Under ₹1 Lakh</option>
+                            <option>₹1 – ₹5 Lakhs</option>
+                            <option>₹5 – ₹15 Lakhs</option>
+                            <option>₹15 – ₹30 Lakhs</option>
+                            <option>₹30+ Lakhs</option>
+                        </select>
+                    </div>
+
+                    <!-- Actions -->
+                    <button class="btn btn-primary w-100 mb-2" disabled>
+                        Apply Filters
+                    </button>
+                    <button class="btn btn-outline-light w-100" disabled>
+                        Reset Filters
+                    </button>
+
+                </div>
+            </aside>
+
+            <section class="col-lg-9">
+                <!-- BADGES -->
+                <div class="row mb-4">
+                    <div class="col text-center">
+                        <div class="info-bar p-3 rounded">
+                            <span class="badge bg-dark me-2">Commercial Fleet</span>
+                            <span class="badge bg-danger me-2">Heavy Duty</span>
+                            <span class="badge bg-success me-2">Long Range</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TRUCKS CARDS -->
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="vehicle-card card h-100">
+                            <img src="../../assets/images/Tesla-Semi_01.webp" class="card-img-top img-fluid rounded"
+                                loading="lazy" alt="Tesla Semi electric truck">
+                            <div class="card-body d-flex flex-column">
+                                <h5>Tesla Semi</h5>
+                                <ul class="vehicle-specs list-unstyled mt-3 mb-4">
+                                    <li>Range: <strong>800 km (long-haul version)</strong></li>
+                                    <li>Payload: <strong>82,000-lb GVW (Fully Loaded)</strong></li>
+                                    <li>Charging: <strong>Megacharger: 70% of its range in 30 minutes</strong>
+                                    </li>
+                                    <li>Usage: <strong>Commercial / Logistics</strong></li>
+                                </ul>
+                                <div class="mt-auto d-flex gap-4">
+                                    <a href="./e-trucks.html#truck-fleet-inquiry" class="btn btn-outline-primary btn-sm">Fleet
+                                        Inquiry</a>
+
+                                    <a href="../details/t1.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="vehicle-card card h-100">
+                            <img src="../../assets/images/daf-etruck1.jfif" class="card-img-top img-fluid rounded"
+                                loading="lazy" alt="DAF XF Electric truck">
+                            <div class="card-body d-flex flex-column">
+                                <h5>DAF XF Electric</h5>
+                                <ul class="vehicle-specs list-unstyled mt-3 mb-4">
+                                    <li>Range: <strong>500 km (310+ miles)</strong></li>
+                                    <li>Payload: <strong>50 Tonnes(Max GCW)</strong></li>
+                                    <li>Charging(0-80%): <strong>45 min (3-pack config)</strong></li>
+                                    <li>Usage: <strong>high-efficiency, heavy-duty Commercial /
+                                            Logistics</strong></li>
+                                </ul>
+                                <div class="mt-auto d-flex gap-4">
+                                    <a href="./e-trucks.html#truck-fleet-inquiry" class="btn btn-outline-primary btn-sm">Fleet Inquiry</a>
+                                    <a href="../details/t2.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="vehicle-card card h-100">
+                            <img src="../../assets/images/volvo_truck__1.jpg" class="card-img-top img-fluid rounded"
+                                loading="lazy" alt="TVolvo FH Aero Electric truck">
+
+                            <div class="card-body d-flex flex-column">
+                                <h5>Volvo FH Aero Electric</h5>
+
+                                <ul class="vehicle-specs list-unstyled mt-3 mb-4">
+                                    <li>Range: <strong> Up to 300 km on a single charge</strong></li>
+                                    <li>Payload: <strong>Up to 44 tonnes GCW (standard)</strong></li>
+                                    <li>Charging: <strong>2.5 hours for a full charge using DC (250 kW)</strong>
+                                    </li>
+                                    <li>Usage: <strong> high-efficiency regional and interregional
+                                            haulage</strong></li>
+                                </ul>
+
+                                <div class="mt-auto d-flex gap-4">
+                                    <a href="./e-trucks.html#truck-fleet-inquiry" class="btn btn-outline-primary btn-sm">Fleet
+                                        Inquiry</a>
+                                    
+                                    <a href="../details/t3.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="vehicle-card card h-100">
+                            <img src="../../assets/images/freightliner-em2-1.avif"
+                                class="card-img-top img-fluid rounded" loading="lazy" alt="Freightliner eM2 truck">
+                            <div class="card-body d-flex flex-column">
+                                <h5>Freightliner eM2 - Class 7</h5>
+                                <ul class="vehicle-specs list-unstyled mt-3 mb-4">
+                                    <li>Range: <strong>400 km (long-haul version)</strong></li>
+                                    <li>Payload: <strong>33,000 lbs GVWR (Fully Loaded)</strong></li>
+                                    <li>Charging: <strong> 0% to 80% in ~90 min</strong></li>
+                                    <li>Usage: <strong>Urban delivery, Pickup and Delivery (P&D)</strong></li>
+                                </ul>
+                                <div class="mt-auto d-flex gap-4">
+                                    <a href="./e-trucks.html#truck-fleet-inquiry" class="btn btn-outline-primary btn-sm">Fleet
+                                        Inquiry</a>
+
+                                    <a href="../details/t4.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="vehicle-card card h-100">
+                            <img src="../../assets/images/r1t-rivian.webp" class="card-img-top img-fluid rounded"
+                                loading="lazy" alt="Rivian R1T Pickup truck">
+                            <div class="card-body d-flex flex-column">
+                                <h5>Rivian R1T: Quad-Motor AWD (Max)</h5>
+                                <ul class="vehicle-specs list-unstyled mt-3 mb-4">
+                                    <li>Range: <strong>374 - 420 miles max</strong></li>
+                                    <li>Payload: <strong>1,764 lbs (towing 11,000 lbs) </strong></li>
+                                    <li>Charging: <strong>Built-in Tesla-style NACS charging port</strong></li>
+                                    <li>Usage: <strong> luxury pickup truck</strong></li>
+                                </ul>
+                                <div class="mt-auto d-flex gap-4">
+                                    <a href="./e-trucks.html#truck-fleet-inquiry" class="btn btn-outline-primary btn-sm">Fleet
+                                        Inquiry</a>
+
+                                    <a href="../details/t5.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+
+
+    </section>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="vehicleFilter">
+
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Filter</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+
+        <div class="offcanvas-body">
+
+            <div class="filter-box p-4">
+
+                <h5 class="mb-4">Filter Vehicles</h5>
+
+                <!-- Usage Type -->
+                <div class="mb-4">
+                    <h6>Usage</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="usage-personal">
+                        <label class="form-check-label" for="usage-personal">
+                            Personal
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="usage-commercial">
+                        <label class="form-check-label" for="usage-commercial">
+                            Commercial
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Range -->
+                <div class="mb-4">
+                    <h6>Range</h6>
+                    <select class="form-select">
+                        <option selected>Any</option>
+                        <option>Up to 100 km</option>
+                        <option>100 – 300 km</option>
+                        <option>300 – 500 km</option>
+                        <option>500+ km</option>
+                    </select>
+                </div>
+
+                <!-- Charging -->
+                <div class="mb-4">
+                    <h6>Charging</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="charge-home">
+                        <label class="form-check-label" for="charge-home">
+                            Home Charging
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="charge-fast">
+                        <label class="form-check-label" for="charge-fast">
+                            Fast Charging
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Budget -->
+                <div class="mb-4">
+                    <h6>Budget</h6>
+                    <select class="form-select">
+                        <option selected>Any</option>
+                        <option>Under ₹1 Lakh</option>
+                        <option>₹1 – ₹5 Lakhs</option>
+                        <option>₹5 – ₹15 Lakhs</option>
+                        <option>₹15 – ₹30 Lakhs</option>
+                        <option>₹30+ Lakhs</option>
+                    </select>
+                </div>
+
+                <!-- Actions -->
+                <button class="btn btn-primary w-100 mb-2">
+                    Apply Filters
+                </button>
+                <button class="btn btn-outline-light w-100">
+                    Reset Filters
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <!-- CTA -->
+    <hr class="border-secondary opacity-25 my-5">
+    <section class="vehicles-cta py-5 mt-5">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Building an Electric Truck Fleet?</h2>
+                <p class="mx-auto" style="max-width: 720px;">
+                    From urban delivery to long-haul logistics, our experts will help you
+                    select the right electric trucks and charging solutions for your operations.
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+
+                    <form id="truck-fleet-inquiry" class="fleet-form p-4 rounded" action="#" method="post">
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Company Name" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Contact Person" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Business Email" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="tel" class="form-control" placeholder="Phone Number" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <select class="form-select" required>
+                                    <option value="">Truck Application</option>
+                                    <option>Urban Delivery</option>
+                                    <option>Regional Haulage</option>
+                                    <option>Long-Haul Logistics</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <select class="form-select" required>
+                                    <option value="">Estimated Fleet Size</option>
+                                    <option>1–5 Trucks</option>
+                                    <option>6–20 Trucks</option>
+                                    <option>20+ Trucks</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <textarea class="form-control" rows="3"
+                                    placeholder="Describe routes, payload requirements, or charging availability"></textarea>
+                            </div>
+
+                            <div class="col-12 text-center mt-3">
+                                <button type="submit" class="btn btn-outline-primary px-5 rounded-pill">
+                                    Request Truck Fleet Consultation
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="border-secondary opacity-25 my-4">
+
+    <!-- ---------------FOOTER----------------- -->
+    <footer class="footer pt-5 b1">
+        <div class="container-fluid b1">
+            <div class="row g-4 mx-5">
+
+                <!-- BRAND -->
+                <div class="col-lg-4 col-md-6 ft-b b1">
+                    <h5 class="fw-bold mb-3">
+                        EVOLVE <span class="text-primary">Electric</span>
+                    </h5>
+                    <p class="small">
+                        Driving the future of electric mobility with smart, clean, and
+                        sustainable transportation solutions for people and businesses.
+                    </p>
+
+                    <div class="d-flex fs-3 gap-3 mt-3">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="col-lg-2 col-md-6 ft-li b1">
+                    <h5 class="fw-semibold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled small d-flex flex-column">
+
+                        <li class="mb-2">
+                            <a href="../../index.html" class="text-decoration-none">Home</a>
+                        </li>
+
+                        <li class="mb-2"><a href="../vehicles.html" class="text-decoration-none">Vehicles</a>
+                        </li>
+
+                        <li class="mb-2"><a href="../technology.html"
+                                class="text-decoration-none">Technology</a></li>
+
+                        <li class="mb-2"><a href="../charging.html" class=" text-decoration-none">Charging</a>
+                        </li>
+
+                        <li class="mb-2"><a href="../about.html" class=" text-decoration-none">About Us</a>
+                        </li>
+
+                        <li><a href="../contact.html" class=" text-decoration-none">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- VEHICLES -->
+                <div class="col-lg-3 col-md-6 b1 ft-b">
+                    <h5 class="fw-semibold mb-3">Our Vehicles</h5>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="./e-scooters.html" class="text-decoration-none">Electric Scooters</a></li>
+                        <li class="mb-2"><a href="./e-bikes.html" class="text-decoration-none">Electric Bikes</a></li>
+                        <li class="mb-2"><a href="./e-cars.html" class="text-decoration-none">Electric Cars</a></li>
+                        <li class="mb-2"><a href="./e-buses.html" class="text-decoration-none">Electric Buses</a></li>
+                        <li class="mb-2"><a href="./e-trucks.html" class="text-decoration-none">Electric Trucks</a></li>
+                        
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-lg-3 col-md-6 b1 ft-c">
+                    <h5 class="fw-semibold mb-3">Contact</h5>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i> India
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>
+                            <a href="mailto:support@evolveelectric.com">
+                            support@evolveelectric.com
+                            </a>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone me-2"></i>
+                            <a href="tel:+911223355577">
+                            +91 12233 55577
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary opacity-25 my-1">
+
+            <!-- BOTTOM BAR -->
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center copy px-4 pb-2">
+                <span>© 2026 EVOLVE Electric. All rights reserved.</span>
+
+                <div class="d-flex gap-3 mt-2 mt-md-0">
+                    <a  class="text-decoration-none small">Privacy Policy</a>
+                    <a  class="text-decoration-none small">Terms & Conditions</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- script for bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

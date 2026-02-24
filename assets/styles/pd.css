@@ -1,0 +1,231 @@
+
+body {
+  background: var(--bg-main);
+  color: var(--text-primary);
+}
+
+.section-bg {
+  background: linear-gradient(
+    to bottom,
+    var(--bg-main),
+    var(--bg-section)
+  );
+}
+
+/* --- Product Carousel --- */
+#productCarousel {
+  background: var(--bg-card);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+#productCarousel .carousel-inner {
+  height: 520px;
+  border-radius: 16px;
+}
+
+#productCarousel .carousel-item {
+  height: 100%;
+}
+
+#productCarousel .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain; 
+  border-radius: 12px;
+}
+
+/* Carousel indicators */
+.carousel-indicators [data-bs-target] {
+  background-color: var(--text-muted);
+}
+
+.carousel-indicators .active {
+  background-color: var(--accent-primary) !important;
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+  #productCarousel .carousel-inner {
+    height: 360px;
+  }
+}
+
+.product-title {
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.product-price {
+  color: var(--text-primary);
+}
+.pd-ex{
+    color: var(--text-muted);
+}
+
+.badge-ev {
+  background: var(--accent-success);
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.spec-list li {
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.pdd a{
+    text-decoration: none;
+
+}
+
+
+.section-title {
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+/* ----varint and color---- */
+
+.variant-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.variant-card p {
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.color-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.text-primary-variant {
+  color: var(--text-primary);
+}
+
+.price-text {
+  color: var(--accent-hover)!important;
+}
+
+/* Ather Official Color Palette */
+.cosmic-black { background-color: #0D0D0D; }
+.still-white  { background-color: #F2F2F2; }
+.space-grey   { background-color: #3D4244; }
+.lunar-grey   { background-color: #A8A9AD; }
+.stealth-blue { background-color: #1B2E4B; }
+.true-red     { background-color: #9B1B1B; }
+.salt-green   { background-color: #C2D5BB; }
+
+.color-dot:hover {
+  border-color: var(--accent-primary);
+  transform: scale(1.1);
+}
+
+
+.accordion-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+.accordion-button {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  transition: all 0.4s ease;
+}
+
+.accordion-button:not(.collapsed) {
+  background: var(--bg-section);
+  color: var(--accent-success);
+  box-shadow: none;
+}
+
+.accordion-body {
+  color: var(--text-secondary);
+}
+
+.spec-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.spec-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.spec-list li:last-child {
+    border-bottom: none;
+}
+
+.text-accent {
+    color: var(--accent-primary);
+    text-decoration: none;
+}
+
+.spec-list li strong + text {
+    color: var(--text-muted);
+    font-size: 0.9em;
+}
+
+/* ola color */
+.midnight-blue  { background-color: #191970; }
+.vogue-silver    { background-color: #C0C0C0; }
+.funk-pink       { background-color: #FF69B4; }
+.stellar-blue    { background-color: #4682B4; }
+.neon-green      { background-color: #39FF14; }
+.coral-glam      { background-color: #FF7F50; }
+.amethist-purple { background-color: #9966CC; }
+.jet-black       { background-color: #000000; }
+.porcelain-white { background-color: #F8F8FF; border: 1px solid var(--border-color); }
+
+/* kaabo */
+.carbon-black { background-color: #1A1A1A; }
+.king-gold    { background-color: #D4AF37; }
+
+/* nqi gts */
+.niu-white-red  { background: linear-gradient(135deg, #FFFFFF 50%, #FF0000 50%); }
+.niu-black-red  { background: linear-gradient(135deg, #000000 50%, #FF0000 50%); }
+.niu-black-white { background: linear-gradient(135deg, #000000 50%, #FFFFFF 50%); }
+.niu-matte-grey  { background-color: #696969; }
+
+/* revolt rv400 */
+.cosmic-black     { background-color: #0B0B0B; }
+.pacific-blue     { background-color: #1C3D5A; }
+.rebel-red        { background-color: #A52A2A; }
+.lunar-green      { background-color: #4F5D54; }
+.eclipse-red      { background-color: #8B0000; }
+.lightning-yellow { background-color: #FFD700; }
+.india-blue       { background-color: #002D62; }
+
+/* livewire */
+.asphalt-black  { background-color: #121212; }
+.nightfall-blue { background-color: #1A2B3C; }
+.millrace-blue  { background-color: #3498DB; }
+.nimbus-gray    { background-color: #7F8C8D; }
+
+/* bmw ce */
+.bmw-cosmic-black { background-color: #0F0F0F; }
+
+.bmw-highline-multi { background: linear-gradient(45deg, #00B2B2 33%, #FFFFFF 33%, #FFFFFF 66%, #1A2B3C 66%); }
+
+/* f77 */
+.uv-supersonic-silver   { background-color: #C0C0C0; }
+.uv-stealth-grey        { background-color: #4A4A4A; }
+.uv-plasma-red          { background-color: #EF4444; }
+.uv-lightning-blue      { background-color: #3B82F6; }
+.uv-afterburner-yellow  { background-color: #FACC15; }
+.uv-cosmic-black        { background-color: #0B0F14; }
+.uv-stellar-white       { background-color: #E5E7EB; border: 1px solid var(--border-color); }
+
+/* veltoric */
+.color-mint         { background-color: #98FF98; }
+.color-pine-green   { background-color: #01796F; }
+.color-cherry-crimson { background-color: #DC143C; }
+.color-stone-gray   { background-color: #8C92AC; }

@@ -1,0 +1,135 @@
+.about-hero,
+.about-cta {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-hero>.container-fluid,
+.about-sustainability .container,
+.about-cta>.container {
+    position: relative;
+    z-index: 2;
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/byd_about.jpg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+}
+
+.about-sustainability {
+    position: relative;
+    background-image: url(../images/factory.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.about-sustainability::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.842);
+}
+
+
+.hero h1 {
+    color: var(--accent-primary);
+}
+
+.hero h2 {
+    color: var(--text-primary);
+}
+
+.hero p {
+    color: var(--text-secondary);
+
+}
+
+.abt-bg{
+    background: linear-gradient(
+    180deg,
+    var(--bg-main),
+    var(--bg-section)
+  );
+}
+
+/* VISION */
+.about-vision .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.about-vision .card:hover {
+    transform: translateY(-6px);
+}
+
+.card-body h4 {
+    color: var(--text-primary);
+}
+
+.card-body p,
+.card-body ul li {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.about-products h2,
+.about-sustainability h2 {
+    color: var(--accent-primary);
+}
+
+
+
+/* ================= TRUST ================= */
+.about-trust h3 {
+    color: var(--secondary);
+}
+
+.bg-img1 .col-lg-6{
+    position: relative;
+  z-index: 2;
+}
+
+/* ================= CTA BACKGROUND ================= */
+
+.about-cta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/images\ \(1\).jfif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 0.1;
+}
+
+.charging-cta h2 {
+  font-weight: 600;
+}
+
+.charging-cta-text {
+  max-width: 620px;
+  margin-inline: auto;
+  color: var(--text-secondary);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background: transparent;
+}
+
+.breadcrumb a {
+    cursor: pointer;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    color: var(--text-muted);
+}
